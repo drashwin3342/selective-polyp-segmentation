@@ -1,0 +1,10 @@
+{
+  "seed": 7,
+  "epochs": 30,
+  "batch": 8,
+  "judge_epochs": 60,
+  "torch": "1.12.1+cu116",
+  "archive": "03b30e21d584e04facf49397a2576738fd626815771afbbf788f74a7153478f7",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "manifest": "2cea5f76e1c24026c2fa4be0fbc04c210b8a85066981a740f779930ae4e41bf7"
+}

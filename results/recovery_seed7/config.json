@@ -1,0 +1,8 @@
+{
+  "seed": 7,
+  "plain": false,
+  "epochs": 20,
+  "batch": 12,
+  "params": 502762,
+  "manifest": "2cea5f76e1c24026c2fa4be0fbc04c210b8a85066981a740f779930ae4e41bf7"
+}

@@ -1,0 +1,11 @@
+# External evaluation plan
+
+Recorded locally before running inference on the new external sets. This is a retrospective extension of development work on Kvasir-SEG, ETIS, the reconstructed ColonDB set and Kvasir V2 cecum images. It is not a public preregistration.
+
+Use the processed PolypGen validation partition in full, regardless of source label. Separate images with positive and empty reference masks. Audit source-label conflicts and resized targets. Use identifier-matched CVC-ClinicDB, CVC-300 and ColonDB test pairs as secondary checks. Do not fit any network on these data. Screen for near matches to Kvasir via the original thumbnail rule. Record exclusions.
+
+Compare the original MobileNetV2 decoder with a torchvision LR-ASPP MobileNetV3-Large trained on the same split, seeds 7, 17, 27 and 30-epoch schedule. Average metrics across seeds without ensembling. For each model compute 160 and 256 inputs from source. Use top-256 mean logit on the common 160-square grid. Set the operating threshold to the 46th of 50 original cecum calibration scores with a zero floor. Retain strict inequality.
+
+Compare unfiltered, individually calibrated, full joint and gated joint decisions. The full cascade accepts the low mask if its score exceeds the common threshold and otherwise evaluates high resolution. The proposed gate stops empty if low support is at most −2. Calibrate the maximum with unavailable high scores masked out. Also apply the gate using the original full cutoff to separate pruning from recalibration. Sensitivity floors are −4 and 0. Include the old peak score as a secondary endpoint.
+
+Primary comparisons are gated versus full and high-only. Report positive-image Dice, negative-image alarm rate, retry fraction and convolution multiply-accumulates. Use paired, seed-averaged resampling with 5,000 draws grouped by the sequence or center prefix for PolypGen. Include subgroup and sequence-balanced summaries. Do not interpret center codes or sequence numbers as verified patients. Assess sensitivity to calibration population in a separate analysis by leaving out each PolypGen sequence and ranking scores on the remaining negative sequences. This reanalysis reuses the external dataset and cannot establish prospective error control.

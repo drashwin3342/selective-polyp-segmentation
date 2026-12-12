@@ -1,0 +1,13 @@
+{
+  "variant": "v3",
+  "seed": 27,
+  "epochs": 30,
+  "batch": 16,
+  "judge_epochs": 60,
+  "torch": "1.12.1+cu116",
+  "archive": "03b30e21d584e04facf49397a2576738fd626815771afbbf788f74a7153478f7",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "manifest": "2cea5f76e1c24026c2fa4be0fbc04c210b8a85066981a740f779930ae4e41bf7",
+  "backbone": "7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f",
+  "parameters": 1528330
+}
