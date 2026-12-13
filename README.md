@@ -87,4 +87,4 @@ The analysis is retrospective. Sequence and center identifiers are imperfect pro
 
 ## Attribution
 
-Please cite the original datasets and model papers linked in [DATASETS.md](DATASETS.md) and identify the repository commit used. OpenAI Codex and Anthropic Claude assisted with implementation, experiment execution, analysis and documentation; the author verified the analyses. The author has not selected an open-source license for the code or weights. Dataset and pretrained-model terms apply independently.
+Please cite the original datasets and model papers linked in [DATASETS.md](DATASETS.md) and identify the repository commit used. The author has not selected an open-source license for the code or weights. Dataset and pretrained-model terms apply independently.
