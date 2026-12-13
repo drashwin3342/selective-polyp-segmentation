@@ -1,0 +1,25 @@
+{
+  "model": "pvtv2_b0_fpn",
+  "train": "data/TrainDataset",
+  "negatives": null,
+  "neg_fraction": 0.2,
+  "sides": [
+    224,
+    288,
+    352
+  ],
+  "batch": 8,
+  "epochs": 60,
+  "lr": 0.0001,
+  "seed": 17,
+  "workers": 2,
+  "no_pretrained": false,
+  "out": "runs_gpu/pvtb0_s17",
+  "max_steps": 0,
+  "positives": 1450,
+  "negatives_available": 0,
+  "negatives_used": 0,
+  "device": "cuda",
+  "torch": "1.12.1+cu116",
+  "parameters": 3738657
+}

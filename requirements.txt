@@ -6,3 +6,6 @@ Pillow>=9.1
 scipy>=1.9
 matplotlib>=3.5
 requests>=2.27
+pandas>=1.4
+# Revision code only (upgrade/): PVTv2 encoders. Trained with timm 0.9.16; checkpoints also load with timm 1.0.
+timm>=0.9.16
