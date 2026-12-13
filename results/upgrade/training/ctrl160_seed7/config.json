@@ -1,0 +1,15 @@
+{
+  "data": "data/kvasir_train_ms.npz",
+  "init": "data/mobilenet_v2-7ebf99e0.pth",
+  "sides": [
+    160
+  ],
+  "seed": 7,
+  "epochs": 30,
+  "batch": 16,
+  "threads": 2,
+  "out": "runs/ctrl160_seed7",
+  "n": 584,
+  "device": "cpu",
+  "torch": "2.15.0+cpu"
+}
